@@ -1,1 +1,3 @@
-Welcome to the MTA-Eagle-Editor wiki!
+# Eagle Editor Documentation
+
+The documentation index is available on the [[Home]] page.
