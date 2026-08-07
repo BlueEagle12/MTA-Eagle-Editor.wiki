@@ -32,6 +32,12 @@ generates LODs, configures lighting and physics, and validates project output.
 - [[Breakable Props|Breakable-Props]] — destructible GTA props
 - [[Custom Traffic Lights|Custom-Traffic-Lights]] — native traffic-light setup
 
+## Blender integration
+
+Blender scene import uses
+[BlueEagle12/MTA-Tool-Kit](https://github.com/BlueEagle12/MTA-Tool-Kit)
+(`eagle_mta_toolkit`) for resource generation and Eagle scene metadata.
+
 ## Support
 
 Report reproducible problems on the
