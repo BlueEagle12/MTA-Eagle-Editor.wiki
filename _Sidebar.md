@@ -4,6 +4,7 @@
 
 ### Project and lighting
 
+- [[Controls]]
 - [[EagleScene]]
 - [[Lights]]
 - [[Material Emitters|Material-Emitters]]

@@ -20,6 +20,7 @@ generates LODs, configures lighting and physics, and validates project output.
 
 ## Project and lighting
 
+- [[Controls]] — complete keyboard and mouse reference
 - [[EagleScene]] — versioned editor metadata and saving
 - [[Lights]] — importing, exporting, and editing lights
 - [[Material Emitters|Material-Emitters]] — emissive material lighting
