@@ -66,9 +66,9 @@ Recommended mapping:
 - Use custom properties for `profile` and `castsShadow` when present.
 
 Direction should be exported as the light's forward vector in MTA/world space.
-For directional lights, position is ignored by the current editor and bake pass.
+For directional lights, position is ignored by the editor and bake pass.
 
-## Current Editor Support
+## Editor support
 
 - Loads the resource's EagleScene `lights` section at startup.
 - Loads the EagleScene snapshot under
@@ -76,10 +76,15 @@ For directional lights, position is ignored by the current editor and bake pass.
 - Drag/drop imports XML light lists.
 - Adds, removes, edits, and explicitly saves lights to EagleScene.
 - Edits Sun/Moon as ordinary named directional lights.
-- Runs a CPU vertex-light bake evaluation pass and reports affected vertices.
+- Runs CPU or GPU-assisted vertex-light bake evaluation and reports affected
+  vertices and batches.
 - Shows editor lights in the 3D scene. The selected light is highlighted.
 - Moves selected lights with the viewport gimbal while the Lights tab is active.
 - Provides RGB bar controls plus a Kelvin temperature edit field.
+- Queues changed project DFF vertex colors for Save/Save WIP and preserves
+  separate day/night prelight streams where present.
 
-The current bake pass evaluates lighting over loaded scene vertices. DFF prelight
-writeback into IMG archives is the next implementation stage.
+The Bake workspace evaluates lighting over loaded scene vertices. A normal
+resource Save writes queued DFF prelight changes through the same validated
+loose-file/IMG staging path used by other asset edits. See
+[[Lighting and Baking|Lighting-and-Baking]].

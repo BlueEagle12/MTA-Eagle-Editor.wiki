@@ -119,3 +119,6 @@ These bindings apply while the Simulate tab is playing.
 - Some tabs reserve inputs for their active tools, so a shortcut may be
   unavailable while a modal dialog, search field, simulation, or drag is in
   progress.
+
+See the [[Workspace Guide|Workspace-Guide]] for the purpose of each tab and how
+selection, render modes, transform space, and background operations interact.

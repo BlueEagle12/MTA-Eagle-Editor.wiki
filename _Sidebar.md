@@ -1,25 +1,41 @@
 ## Eagle Editor v0.1.6
 
 - [[Home]]
-
-### Project and lighting
-
+- [[Getting Started|Getting-Started]]
+- [[Workspace Guide|Workspace-Guide]]
 - [[Controls]]
+
+### Projects and assets
+
+- [[Projects, Saving, and Recovery|Projects-Saving-and-Recovery]]
+- [[Asset Browser and IMG Archives|Asset-Browser-and-IMG-Archives]]
+- [[Native Blender Map Builder|Native-Blender-Map-Builder]]
 - [[EagleScene]]
-- [[Lights]]
-- [[Material Emitters|Material-Emitters]]
-- [[Shadow Casters|Shadow-Casters]]
 
-### Collision and behavior
+### Editing and validation
 
-- [[Collision Capsules|Collision-Capsules]]
-- [[Collision Cuboids|Collision-Cuboids]]
-- [[Breakable Props|Breakable-Props]]
-- [[Custom Traffic Lights|Custom-Traffic-Lights]]
+- [[DFF Editing|DFF-Editing]]
+- [[COL Editing|COL-Editing]]
+- [[LOD Generation and Audit|LOD-Generation-and-Audit]]
+- [[Validation and Optimization|Validation-and-Optimization]]
+
+### Lighting and world
+
+- [[Lighting and Baking|Lighting-and-Baking]]
+- [[World Tools|World-Tools]]
+- [[Vehicles]]
 - [[Water Cull Volumes|Water-Cull-Volumes]]
 
-### Blender
+### Advanced behavior
 
-- [[Native Blender Map Builder|Native-Blender-Map-Builder]]
+- [[Breakable Props|Breakable-Props]]
+- [[Custom Traffic Lights|Custom-Traffic-Lights]]
+- [[Collision Capsules|Collision-Capsules]]
+- [[Collision Cuboids|Collision-Cuboids]]
+- [[Material Emitters|Material-Emitters]]
+- [[Shadow Casters|Shadow-Casters]]
+- [[Lights]]
 
-[Repository](https://github.com/BlueEagle12/MTA-Eagle-Editor) · [Issues](https://github.com/BlueEagle12/MTA-Eagle-Editor/issues)
+- [[Troubleshooting]]
+
+[Repository](https://github.com/BlueEagle12/MTA-Eagle-Editor) · [Releases](https://github.com/BlueEagle12/MTA-Eagle-Editor/releases) · [Issues](https://github.com/BlueEagle12/MTA-Eagle-Editor/issues)

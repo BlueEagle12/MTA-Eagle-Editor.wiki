@@ -1,48 +1,65 @@
 # Eagle Editor Wiki
 
-Eagle Editor is a native 3D world and asset editor for Multi Theft Auto: San
-Andreas. It previews Eagle resources, edits RenderWare assets and collisions,
-generates LODs, configures lighting and physics, and validates project output.
+Eagle Editor is a native 3D world and RenderWare asset editor for Multi Theft
+Auto: San Andreas. It opens a complete Eagle/MTA resource, previews the world,
+edits DFF, COL, TXD, IMG, map, definition, lighting, physics, water, race, and
+project metadata, then validates and saves the result.
 
 - Current release: **v0.1.6**
 - Platforms: **Windows x86-64** and **Linux x86-64**
-- Repository: [BlueEagle12/MTA-Eagle-Editor](https://github.com/BlueEagle12/MTA-Eagle-Editor)
+- [Download the latest release](https://github.com/BlueEagle12/MTA-Eagle-Editor/releases/latest)
+- [Source repository](https://github.com/BlueEagle12/MTA-Eagle-Editor)
 
-## Start here
+> [!IMPORTANT]
+> Eagle Editor is still an early public release. Keep production resources in
+> version control or make a backup before bulk optimization, repair, generation,
+> or save operations.
 
-1. Download and extract the package for your platform from the
-   [releases page](https://github.com/BlueEagle12/MTA-Eagle-Editor/releases).
-2. Run `EagleEditor.exe` on Windows or `./EagleEditor` on Linux.
-3. Open the root folder of an existing Eagle/MTA resource in the Project
-   Manager, or choose **New Project**.
-4. Back up production resources or keep them under version control before
-   running bulk repair or optimization.
+## New users
 
-## Project and lighting
+1. Follow [[Getting Started|Getting-Started]] to install Eagle and open or
+   create a resource.
+2. Read [[Projects, Saving, and Recovery|Projects-Saving-and-Recovery]] before
+   modifying a production map.
+3. Use the [[Workspace Guide|Workspace-Guide]] to understand every major tab.
+4. Keep the [[Controls and Shortcuts|Controls]] page nearby while learning the
+   viewport and mesh editor.
 
-- [[Controls]] — complete keyboard and mouse reference
-- [[EagleScene]] — versioned editor metadata and saving
-- [[Lights]] — importing, exporting, and editing lights
-- [[Material Emitters|Material-Emitters]] — emissive material lighting
-- [[Shadow Casters|Shadow-Casters]] — material and face shadow overrides
+## Core editing guides
 
-## Collision and runtime behavior
+- [[Asset Browser and IMG Archives|Asset-Browser-and-IMG-Archives]] — inspect,
+  import, pair, replace, merge, and save project assets.
+- [[DFF Editing|DFF-Editing]] — geometry, materials, UVs, 2DFX, fractures,
+  pivots, boolean cutters, optimization, and staging.
+- [[COL Editing|COL-Editing]] — collision meshes, primitives, materials,
+  shadow collision, validation, and generation.
+- [[LOD Generation and Audit|LOD-Generation-and-Audit]] — generate LOD assets,
+  review assignments, inspect coverage, and fix unsafe results.
+- [[Validation and Optimization|Validation-and-Optimization]] — scan a project,
+  understand findings, and run targeted background repairs.
 
-- [[Collision Capsules|Collision-Capsules]] — editable capsule collision
-- [[Collision Cuboids|Collision-Cuboids]] — rotated collision boxes
-- [[Breakable Props|Breakable-Props]] — destructible GTA props
-- [[Custom Traffic Lights|Custom-Traffic-Lights]] — native traffic-light setup
-- [[Water Cull Volumes|Water-Cull-Volumes]] — hide map water inside volumes
+## Lighting, behavior, and world tools
 
-## Blender integration
+- [[Lighting and Baking|Lighting-and-Baking]] — lights, vertex colors, material
+  emitters, shadow controls, day/night channels, and bake workflow.
+- [[World Tools|World-Tools]] — Water, CULL, Race, Scene, and Simulate tabs.
+- [[Vehicles]] — preview, organize, export, and edit custom vehicles.
+- [[Breakable Props|Breakable-Props]] and
+  [[Custom Traffic Lights|Custom-Traffic-Lights]] — native GTA behavior.
+- [[Collision Capsules|Collision-Capsules]] and
+  [[Collision Cuboids|Collision-Cuboids]] — editable collision metadata.
 
-Eagle's [[Native Blender Map Builder|Native-Blender-Map-Builder]] evaluates a
-saved Blender scene and builds the RenderWare assets, archives, definitions,
-and placements directly. DragonFF and a separate Tool Kit installation are no
-longer required.
+## Importing and project metadata
+
+- [[Native Blender Map Builder|Native-Blender-Map-Builder]] — turn a saved
+  Blender scene into DFF/TXD/IMG definitions and placements.
+- [[EagleScene]] — editor-only project metadata and forward-compatible saving.
+- [[Troubleshooting]] — startup, Blender, save, archive, rendering, and issue
+  reporting guidance.
 
 ## Support
 
 Report reproducible problems on the
-[issue tracker](https://github.com/BlueEagle12/MTA-Eagle-Editor/issues) with the
-operating system, steps to reproduce, and relevant project or log details.
+[issue tracker](https://github.com/BlueEagle12/MTA-Eagle-Editor/issues). Include
+the operating system, Eagle version, exact steps, the affected asset or project
+layout, and relevant logs. Do not attach copyrighted GTA assets publicly.

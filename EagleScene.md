@@ -41,8 +41,16 @@ newer editor versions add information without older versions throwing it away.
 The file is for the editor, so it does not need to be added to `meta.xml` and
 is not read by `eagleLoader`.
 
+Do not delete EagleScene merely because the map still loads without it. The
+runtime assets remain usable, but editable capsules/cuboids, lights, emitters,
+shadow scopes, and other authoring decisions may no longer be recoverable in
+their original form.
+
 ## Saving
 
 Save, Save As, Save WIP, and autosave write project metadata in the background.
 All changed sections are written together, so a project cannot end up with only
 half of a save. The revision number increases each time a new batch is stored.
+
+For the difference between Save, Save As, Save WIP, autosave, and binary asset
+staging, see [[Projects, Saving, and Recovery|Projects-Saving-and-Recovery]].

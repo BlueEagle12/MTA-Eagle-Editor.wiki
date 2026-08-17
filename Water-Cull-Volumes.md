@@ -13,6 +13,11 @@ below a custom water surface.
    box.
 4. Choose **Write .map**, then save the project.
 
+Use the Move tool to position the zone and the Scale tool to edit its bounds.
+Cull volumes are axis-aligned; use multiple overlapping boxes for an angled or
+irregular interior instead of making one oversized volume that hides water in
+unrelated outdoor areas.
+
 Eagle writes the volumes to `cull.map` as `<cull type="water" ... />` entries.
 It also installs `eagle_cull.lua` and the required client entries in
 `meta.xml` when the resource is saved.
@@ -24,3 +29,15 @@ player has left all of them.
 
 Cull editing participates in undo and redo. Keep the generated `cull.map`,
 `eagle_cull.lua`, and `meta.xml` entries together when moving the resource.
+
+## Testing
+
+1. Save and restart the resource.
+2. Approach the boundary from each accessible direction.
+3. Verify water hides only after entering the intended volume.
+4. Test every overlap and confirm water stays hidden until the last volume is
+   exited.
+5. Confirm each original water dimension is restored after exit.
+
+The editor preview explains the authored bounds, but final runtime behavior
+must be tested with the target MTA client and map scripts.

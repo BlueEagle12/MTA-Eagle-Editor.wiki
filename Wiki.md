@@ -1,3 +1,4 @@
-# Eagle Editor Documentation
+# Eagle Editor documentation
 
-The documentation index is available on the [[Home]] page.
+The complete documentation index is on [[Home]]. New users should begin with
+[[Getting Started|Getting-Started]] and the [[Workspace Guide|Workspace-Guide]].
