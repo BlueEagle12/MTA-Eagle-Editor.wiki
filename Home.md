@@ -4,7 +4,7 @@ Eagle Editor is a native 3D world and asset editor for Multi Theft Auto: San
 Andreas. It previews Eagle resources, edits RenderWare assets and collisions,
 generates LODs, configures lighting and physics, and validates project output.
 
-- Current release: **v0.1.0**
+- Current release: **v0.1.6**
 - Platforms: **Windows x86-64** and **Linux x86-64**
 - Repository: [BlueEagle12/MTA-Eagle-Editor](https://github.com/BlueEagle12/MTA-Eagle-Editor)
 
@@ -32,12 +32,14 @@ generates LODs, configures lighting and physics, and validates project output.
 - [[Collision Cuboids|Collision-Cuboids]] — rotated collision boxes
 - [[Breakable Props|Breakable-Props]] — destructible GTA props
 - [[Custom Traffic Lights|Custom-Traffic-Lights]] — native traffic-light setup
+- [[Water Cull Volumes|Water-Cull-Volumes]] — hide map water inside volumes
 
 ## Blender integration
 
-Blender scene import uses
-[BlueEagle12/MTA-Tool-Kit](https://github.com/BlueEagle12/MTA-Tool-Kit)
-(`eagle_mta_toolkit`) for resource generation and Eagle scene metadata.
+Eagle's [[Native Blender Map Builder|Native-Blender-Map-Builder]] evaluates a
+saved Blender scene and builds the RenderWare assets, archives, definitions,
+and placements directly. DragonFF and a separate Tool Kit installation are no
+longer required.
 
 ## Support
 

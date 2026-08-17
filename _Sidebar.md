@@ -1,4 +1,4 @@
-## Eagle Editor v0.1.0
+## Eagle Editor v0.1.6
 
 - [[Home]]
 
@@ -16,5 +16,10 @@
 - [[Collision Cuboids|Collision-Cuboids]]
 - [[Breakable Props|Breakable-Props]]
 - [[Custom Traffic Lights|Custom-Traffic-Lights]]
+- [[Water Cull Volumes|Water-Cull-Volumes]]
+
+### Blender
+
+- [[Native Blender Map Builder|Native-Blender-Map-Builder]]
 
 [Repository](https://github.com/BlueEagle12/MTA-Eagle-Editor) · [Issues](https://github.com/BlueEagle12/MTA-Eagle-Editor/issues)
