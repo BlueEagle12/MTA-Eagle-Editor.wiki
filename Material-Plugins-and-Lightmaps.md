@@ -16,7 +16,7 @@ Diffuse textures use UV0 and the first secondary UV stream supplies UV1. Shaded 
 
 Material plugins use the `eagle-material-v1` API. Install a plugin folder in `plugins/` beside the executable, Eagle's configuration directory, or the source checkout. Configuration plugins take precedence. Each plugin provides `plugin.json` and compatibility GLSL vertex/fragment shaders; plugins do not run native libraries or scripts.
 
-No material plugin is bundled with the public release. The Halo plugin is excluded.
+Material plugins are installed separately.
 
 Open **Preferences → Plugins** to see installed plugins, their details, and validation errors. Enable or disable a plugin and save preferences to apply the change.
 
