@@ -146,3 +146,9 @@ rejected rather than silently flattened.
 4. Preview the staged DFF in the complete map.
 5. Save the owning archive/resource.
 6. Reload and compare rendering, collision, LOD, and any native behavior.
+
+## Internal elements in v0.1.8
+
+**Separate Internal** turns selected faces into a named internal element in the same DFF. Internal pivot actions target the selection, element bounds, or origin, and can rotate pivot axes while preserving geometry placement. Use **Separate from Object** when a separate object is desired instead. Names are sanitized for RenderWare.
+
+New 2DFX effects prefer the selected effect position, then selected geometry, as the starting position. The dedicated **Vehicle** tab contains the authoring tools described in [[Vehicles]].

@@ -1,6 +1,6 @@
 # Native Blender map builder
 
-Eagle Editor v0.1.6 can turn a saved Blender scene into an Eagle/MTA map
+Eagle Editor v0.1.8 can turn a saved Blender scene into an Eagle/MTA map
 without DragonFF or the standalone MTA Tool Kit. Blender evaluates the scene;
 Eagle owns the spatial slicing and RenderWare output.
 
@@ -10,9 +10,7 @@ Eagle owns the spatial slicing and RenderWare output.
 - A saved `.blend` file.
 - An open Eagle project.
 
-Eagle checks `BLENDER_PATH`, then `blender` on `PATH`, followed by common
-installation locations. Set `BLENDER_PATH` to the exact executable when more
-than one Blender version is installed.
+Eagle checks the Blender installation directory selected in **Preferences** first, then `BLENDER_PATH`, `blender` on `PATH`, and common installation locations. Preferences can scan for installed versions and lets you select one. Set the directory or `BLENDER_PATH` when several versions are installed.
 
 ## Import workflow
 

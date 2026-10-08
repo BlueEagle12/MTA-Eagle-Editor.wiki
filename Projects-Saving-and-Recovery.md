@@ -89,3 +89,7 @@ Click the status bar after a save to inspect the detailed log. Typical blockers
 include an active Blender import, lighting bake, DFF/COL generation, asset
 optimization, vehicle build, another save, or a file operation that currently
 owns the same archive. Finish or cancel that operation before retrying.
+
+## Map destinations in v0.1.8
+
+Standard MTA map files and Eagle zones can be registered and assigned through **Scene → Placement files…**. Save modes retain their membership. See [[Map Files and Default SA World|Map-Files-and-Default-SA-World]] for metadata preservation and definition ownership. The standalone Default SA Map preview cannot be saved.

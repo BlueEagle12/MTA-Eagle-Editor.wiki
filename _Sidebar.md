@@ -1,6 +1,7 @@
-## Eagle Editor v0.1.6
+## Eagle Editor v0.1.8
 
 - [[Home]]
+- [[Release Notes|Release-Notes]]
 - [[Getting Started|Getting-Started]]
 - [[Workspace Guide|Workspace-Guide]]
 - [[Controls]]
@@ -11,6 +12,8 @@
 - [[Asset Browser and IMG Archives|Asset-Browser-and-IMG-Archives]]
 - [[Native Blender Map Builder|Native-Blender-Map-Builder]]
 - [[EagleScene]]
+- [[Map Files and Default SA World|Map-Files-and-Default-SA-World]]
+- [[Material Plugins and Lightmaps|Material-Plugins-and-Lightmaps]]
 
 ### Editing and validation
 

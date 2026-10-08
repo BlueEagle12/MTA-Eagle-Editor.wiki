@@ -86,3 +86,16 @@ before replacing the project model.
 5. Stage/save the owning archives.
 6. Reload in Eagle.
 7. Test handling, damage states, lights, components, and collision in MTA.
+
+## Vehicle authoring in v0.1.8
+
+The DFF Editing workspace has a dedicated **Vehicle** tab. It provides:
+
+- Vehicle conversion and hierarchy validation, including required car frames and `chassis_vlo`.
+- Material presets for vehicle body colors and distinct SA light markers.
+- Dummy presets, component parenting, and dummy positioning from the selection.
+- Body color and light previews for models with recognized vehicle marker materials or frame hierarchies.
+- **Generate chassis_vlo Vehicle LOD** to create an embedded simplified vehicle component; regeneration replaces the existing VLO.
+- **Generate Stock-Style Vehicle Collision** to create and embed a stock-style shell/sphere collision payload while updating RenderWare container sizes.
+
+Stage the DFF and save its owning resource/archive after reviewing the hierarchy, materials, VLO, and collision. Verify vehicle behavior in MTA after export.

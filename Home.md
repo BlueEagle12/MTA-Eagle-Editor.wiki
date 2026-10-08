@@ -5,7 +5,7 @@ Auto: San Andreas. It opens a complete Eagle/MTA resource, previews the world,
 edits DFF, COL, TXD, IMG, map, definition, lighting, physics, water, race, and
 project metadata, then validates and saves the result.
 
-- Current release: **v0.1.6**
+- Current release: **v0.1.8**
 - Platforms: **Windows x86-64** and **Linux x86-64**
 - [Download the latest release](https://github.com/BlueEagle12/MTA-Eagle-Editor/releases/latest)
 - [Source repository](https://github.com/BlueEagle12/MTA-Eagle-Editor)
@@ -14,6 +14,10 @@ project metadata, then validates and saves the result.
 > Eagle Editor is still an early public release. Keep production resources in
 > version control or make a backup before bulk optimization, repair, generation,
 > or save operations.
+
+## Latest update
+
+See [[Release Notes|Release-Notes]] for v0.1.8 changes, [[Map Files and Default SA World|Map-Files-and-Default-SA-World]] for map editing, and [[Material Plugins and Lightmaps|Material-Plugins-and-Lightmaps]] for rendering setup.
 
 ## New users
 
